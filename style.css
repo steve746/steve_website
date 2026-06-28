@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  color: #005a9c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 92%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* TOP NAVIGATION */
+.topbar {
+  background: white;
+  border-bottom: 1px solid #c9d8e8;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.site-name a {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  color: #003b71;
+  font-weight: normal;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #003b71;
+  font-size: 15px;
+}
+
+/* TWO COLUMN PAGE */
+.page-layout {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+/* LEFT COLUMN */
+.left-column {
+  border-right: 1px solid #c9d8e8;
+  padding-right: 28px;
+}
+
+.profile-photo img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin-bottom: 24px;
+}
+
+.sidebar-block {
+  border-top: 1px solid #c9d8e8;
+  padding: 18px 0;
+}
+
+.sidebar-block h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  color: #003b71;
+  font-weight: normal;
+  margin-bottom: 8px;
+}
+
+.sidebar-block h4 {
+  font-size: 14px;
+  color: #444;
+  letter-spacing: 0.7px;
+  margin-bottom: 8px;
+}
+
+.sidebar-block p {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+/* RIGHT COLUMN */
+.right-column {
+  padding-left: 4px;
+}
+
+.intro-section {
+  border-bottom: 1px solid #c9d8e8;
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+}
+
+.intro-section h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 56px;
+  font-weight: normal;
+  color: #003b71;
+  line-height: 1.05;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 2px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 18px;
+}
+
+.field-link {
+  color: #005a9c;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+/* CONTENT SECTIONS */
+.content-section {
+  border-bottom: 1px solid #c9d8e8;
+  padding: 30px 0;
+  scroll-margin-top: 90px;
+}
+
+.content-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #003b71;
+  font-weight: normal;
+  font-size: 34px;
+  margin-bottom: 14px;
+}
+
+.content-section p {
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+/* RESEARCH GRID */
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin: 22px 0;
+}
+
+.research-grid div {
+  border-top: 2px solid #c9d8e8;
+  padding-top: 14px;
+}
+
+.research-grid h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #003b71;
+  font-size: 23px;
+  font-weight: normal;
+  margin-bottom: 8px;
+}
+
+/* EDUCATION */
+.education-item {
+  border-top: 2px solid #c9d8e8;
+  padding-top: 14px;
+  margin-bottom: 24px;
+}
+
+.education-item h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #003b71;
+  font-size: 24px;
+  font-weight: normal;
+  margin-bottom: 6px;
+}
+
+/* FOOTER */
+.footer {
+  border-top: 1px solid #c9d8e8;
+  background: #f8fafc;
+  text-align: center;
+  padding: 22px;
+  color: #444;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .left-column {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: 1px solid #c9d8e8;
+    padding-bottom: 20px;
+  }
+
+  .profile-photo img {
+    max-width: 260px;
+  }
+
+  .intro-section h1 {
+    font-size: 42px;
+  }
+
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-container {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .intro-section h1 {
+    font-size: 34px;
+  }
+
+  .title,
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .content-section h2 {
+    font-size: 28px;
+  }
+
+  .content-section p {
+    font-size: 16px;
+  }
+}
